@@ -101,7 +101,7 @@ export function CTA() {
 
           <SlideInRight className="bg-white/95 backdrop-blur-lg rounded-3xl p-10 shadow-2xl">
             <h3 className="text-gray-900 mb-8">Solicita tu Cotización</h3>
-            <form className="space-y-5" action="https://formsubmit.co/mvvttyy@gmail.com" method="POST">
+            <form className="space-y-5" action="https://formsubmit.co/contacto@televigilancia.net" method="POST">
               {/* FormSubmit config */}
               <input type="hidden" name="_subject" value="Nueva solicitud de cotización - Televigilancia GPS" />
               <input type="hidden" name="_template" value="table" />

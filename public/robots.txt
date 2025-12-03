@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Bloquear rutas técnicas (si existieran)
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://televigilanciagps.vercel.app/sitemap.xml
