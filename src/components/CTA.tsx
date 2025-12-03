@@ -107,6 +107,7 @@ export function CTA() {
               <input type="hidden" name="_template" value="table" />
               <input type="hidden" name="_cc" value="matiasarcos@hotmail.com" />
               <input type="hidden" name="_next" value={`${typeof window !== 'undefined' ? window.location.origin : 'https://televigilanciagps.vercel.app'}/success.html`} />
+              <input type="hidden" name="_url" value={`${typeof window !== 'undefined' ? window.location.href : 'https://televigilanciagps.vercel.app/'}`} />
               {/* Si no deseas reCAPTCHA automático de FormSubmit, descomenta la línea siguiente */}
               {/* <input type="hidden" name="_captcha" value="false" /> */}
               <div>
