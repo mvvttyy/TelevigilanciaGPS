@@ -1,24 +1,65 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nosotros - Televigilancia GPS</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nosotros — Televigilancia GPS</title>
   <style>
-    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 2rem; background: #111827; color: #e5e7eb; }
-    a { color: #60a5fa; }
-    .container { max-width: 800px; margin: 0 auto; }
-    h1 { color: #fff; }
-    .card { background: #1f2937; border: 1px solid #374151; border-radius: 0.5rem; padding: 1.5rem; }
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;background:#0f172a;color:#0b1220;margin:0}
+    .wrap{max-width:1000px;margin:0 auto;padding:24px}
+    .card{background:#ffffff;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.15);padding:32px}
+    h1{margin:0 0 8px 0;font-size:28px;color:#0f172a}
+    h2{margin:24px 0 8px 0;font-size:20px;color:#0f172a}
+    p,li{line-height:1.6;color:#334155}
+    a{color:#2563eb;text-decoration:none}
+    a:hover{text-decoration:underline}
+    .top{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+    .brand{font-weight:700;color:#0f172a}
+    .grid{display:grid;grid-template-columns:1fr;gap:16px}
+    @media(min-width:768px){.grid{grid-template-columns:1fr 1fr}}
+    .footer{margin-top:24px;font-size:14px;color:#64748b}
+    .links{margin-top:8px}
+    .links a{margin-right:12px}
   </style>
 </head>
 <body>
-  <div class="container">
-    <h1>Nosotros</h1>
+  <div class="wrap">
     <div class="card">
-      <p>Página genérica de información sobre la empresa. Actualizaremos este contenido pronto.</p>
+      <div class="top">
+        <a href="/" aria-label="Inicio">← Volver al inicio</a>
+        <span class="brand">Televigilancia GPS</span>
+      </div>
+      <h1>Nosotros</h1>
+      <p>Somos un equipo dedicado a optimizar la gestión de flotas mediante soluciones de monitoreo, análisis y comunicación en tiempo real.</p>
+
+      <div class="grid">
+        <div>
+          <h2>Nuestra misión</h2>
+          <p>Impulsar la eficiencia y seguridad de las operaciones de transporte con tecnología accesible y soporte cercano.</p>
+        </div>
+        <div>
+          <h2>Nuestros valores</h2>
+          <ul>
+            <li>Orientación al cliente</li>
+            <li>Transparencia y confiabilidad</li>
+            <li>Innovación continua</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Contacto</h2>
+      <p>Chile: +56 9 9760 5659 · Bolivia: +591 6927 2720 · contacto@televigilanciagps.net</p>
+
+      <div class="footer">
+        <div class="links">
+          <a href="/privacidad.html">Privacidad</a>
+          <a href="/cookies.html">Cookies</a>
+          <a href="/terminos.html">Términos de servicio</a>
+          <a href="/licencias.html">Licencias</a>
+        </div>
+        <p>Gracias por confiar en Televigilancia GPS.</p>
+      </div>
     </div>
-    <p><a href="/">Volver al inicio</a></p>
   </div>
 </body>
 </html>
