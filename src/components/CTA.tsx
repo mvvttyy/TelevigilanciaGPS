@@ -101,11 +101,14 @@ export function CTA() {
 
           <SlideInRight className="bg-white/95 backdrop-blur-lg rounded-3xl p-10 shadow-2xl">
             <h3 className="text-gray-900 mb-8">Solicita tu Cotización</h3>
-            <form className="space-y-5" action="https://formsubmit.co/matiasarcos@hotmail.com" method="POST">
+            <form className="space-y-5" action="https://formsubmit.co/mvvttyy@gmail.com" method="POST">
               {/* FormSubmit config */}
               <input type="hidden" name="_subject" value="Nueva solicitud de cotización - Televigilancia GPS" />
               <input type="hidden" name="_template" value="table" />
-              <input type="hidden" name="_next" value={`${typeof window !== 'undefined' ? window.location.origin : ''}/success.html`} />
+              <input type="hidden" name="_cc" value="matiasarcos@hotmail.com" />
+              <input type="hidden" name="_next" value={`${typeof window !== 'undefined' ? window.location.origin : 'https://televigilanciagps.vercel.app'}/success.html`} />
+              {/* Si no deseas reCAPTCHA automático de FormSubmit, descomenta la línea siguiente */}
+              {/* <input type="hidden" name="_captcha" value="false" /> */}
               <div>
                 <label htmlFor="name" className="block text-gray-700 mb-2">
                   Nombre Completo
