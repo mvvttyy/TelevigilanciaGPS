@@ -22,8 +22,8 @@ export function CTA() {
               ¿Listo para Optimizar Tu Flota?
             </h2>
             <p className="text-white/90 text-xl">
--              Solicita una demostración gratuita y descubre cómo Televigilancia GPS 
-+              Solicita una cotización y descubre cómo Televigilancia GPS 
+        
+           Solicita una cotización y descubre cómo Televigilancia GPS 
                puede transformar la gestión de tu flota de camiones.
             </p>
 

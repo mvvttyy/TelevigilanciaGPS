@@ -1,4 +1,5 @@
-import { Facebook, Twitter, Linkedin, Instagram } from "lucide-react";
+import { Facebook, Linkedin, Instagram } from "lucide-react";
+import LogoWhite from "../assets/LogoWhite.png";
 
 export function Footer() {
   return (
@@ -7,28 +8,7 @@ export function Footer() {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
-                <svg
-                  className="w-6 h-6 text-white"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
-                  />
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-                  />
-                </svg>
-              </div>
-              <span className="text-white">Televigilancia GPS</span>
+              <img src={LogoWhite} alt="Logotipo Televigilancia GPS" className="h-footer" />
             </div>
             <p className="text-gray-400 mb-4">
               Soluciones avanzadas de rastreo GPS para flotas de camiones y vehículos comerciales.
@@ -37,9 +17,7 @@ export function Footer() {
               <a href="#" className="hover:text-blue-400 transition-colors">
                 <Facebook className="w-5 h-5" />
               </a>
-              <a href="#" className="hover:text-blue-400 transition-colors">
-                <Twitter className="w-5 h-5" />
-              </a>
+              {/* Twitter eliminado */}
               <a href="#" className="hover:text-blue-400 transition-colors">
                 <Linkedin className="w-5 h-5" />
               </a>
@@ -57,21 +35,7 @@ export function Footer() {
                   Características
                 </a>
               </li>
-              <li>
-                <a href="#" className="hover:text-blue-400 transition-colors">
-                  Precios
-                </a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-blue-400 transition-colors">
-                  Casos de Uso
-                </a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-blue-400 transition-colors">
-                  Integraciones
-                </a>
-              </li>
+              {/* Precios, Casos de Uso e Integraciones eliminados */}
             </ul>
           </div>
 
@@ -79,20 +43,11 @@ export function Footer() {
             <h4 className="text-white mb-4">Empresa</h4>
             <ul className="space-y-2">
               <li>
-                <a href="#" className="hover:text-blue-400 transition-colors">
+                <a href="/nosotros.html" className="hover:text-blue-400 transition-colors">
                   Nosotros
                 </a>
               </li>
-              <li>
-                <a href="#" className="hover:text-blue-400 transition-colors">
-                  Blog
-                </a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-blue-400 transition-colors">
-                  Carreras
-                </a>
-              </li>
+              {/* Blog y Carreras eliminados */}
               <li>
                 <a href="#" className="hover:text-blue-400 transition-colors">
                   Contacto
@@ -105,22 +60,22 @@ export function Footer() {
             <h4 className="text-white mb-4">Legal</h4>
             <ul className="space-y-2">
               <li>
-                <a href="#" className="hover:text-blue-400 transition-colors">
+                <a href="/privacidad.html" className="hover:text-blue-400 transition-colors">
                   Privacidad
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-blue-400 transition-colors">
+                <a href="/terminos.html" className="hover:text-blue-400 transition-colors">
                   Términos de Servicio
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-blue-400 transition-colors">
+                <a href="/cookies.html" className="hover:text-blue-400 transition-colors">
                   Cookies
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-blue-400 transition-colors">
+                <a href="/licencias.html" className="hover:text-blue-400 transition-colors">
                   Licencias
                 </a>
               </li>

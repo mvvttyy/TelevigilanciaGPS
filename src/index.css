@@ -607,7 +607,10 @@
   .h-10 {
     height: calc(var(--spacing) * 10);
   }
-
+  .h-footer {
+    height: calc(var(--spacing) * 30);
+    margin-top: -35px;
+  }
   .h-14 {
     height: calc(var(--spacing) * 14);
   }
