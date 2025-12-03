@@ -48,7 +48,7 @@ export function CTA() {
                 </div>
                 <div>
                   <p className="text-white/70">Envíanos un email</p>
-                  <p className="text-white text-xl">contacto@televigilanciagps.net</p>
+                  <p className="text-white text-xl">contacto@televigilancia.net</p>
                 </div>
                 
               </div>
