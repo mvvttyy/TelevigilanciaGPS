@@ -1,5 +1,5 @@
 import { Facebook, Linkedin, Instagram } from "lucide-react";
-import LogoWhite from "../assets/logowhite.png";
+import LogoWhite from "../assets/LogoWhite.png";
 
 export function Footer() {
   return (
