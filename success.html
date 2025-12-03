@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Envío Exitoso | Televigilancia GPS</title>
+    <meta name="description" content="Tu mensaje fue enviado correctamente.">
+    <style>
+      :root {
+        --bg: #0f172a; /* slate-900 */
+        --card: rgba(255,255,255,0.95);
+        --text: #111827; /* gray-900 */
+        --muted: #6b7280; /* gray-500 */
+        --primary: #2563eb; /* blue-600 */
+        --primary-hover: #1d4ed8; /* blue-700 */
+        --success: #22c55e; /* green-500 */
+      }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Noto Sans, "Apple Color Emoji", "Segoe UI Emoji";
+        background: linear-gradient(135deg, #0b1224 0%, #0f172a 60%);
+        color: var(--text);
+        display: grid;
+        place-items: center;
+      }
+      .container {
+        width: min(720px, calc(100% - 2rem));
+        background: var(--card);
+        backdrop-filter: blur(8px);
+        border-radius: 1.5rem;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.45);
+        padding: 2.5rem;
+        text-align: center;
+      }
+      .icon {
+        width: 72px;
+        height: 72px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 999px;
+        background: rgba(34, 197, 94, 0.12);
+        color: var(--success);
+        margin-bottom: 1rem;
+      }
+      h1 {
+        font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+        margin: 0.25rem 0 0.75rem;
+      }
+      p { color: var(--muted); margin: 0.25rem 0 1.25rem; }
+      .actions { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; margin-top: 1.25rem; }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.875rem 1.25rem;
+        border-radius: 0.75rem;
+        text-decoration: none;
+        font-weight: 600;
+        color: white;
+        background: var(--primary);
+        box-shadow: 0 10px 18px -8px rgba(37, 99, 235, 0.6);
+        transition: transform 120ms ease, background 120ms ease;
+      }
+      .btn:hover { background: var(--primary-hover); transform: translateY(-1px); }
+      .link { color: var(--primary); text-decoration: none; font-weight: 600; }
+      .link:hover { text-decoration: underline; }
+      .countdown { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--primary); }
+    </style>
+    <script>
+      let seconds = 6;
+      function tick() {
+        const el = document.getElementById('countdown');
+        if (!el) return;
+        seconds -= 1;
+        el.textContent = seconds.toString();
+        if (seconds <= 0) {
+          window.location.href = '/';
+        } else {
+          setTimeout(tick, 1000);
+        }
+      }
+      window.addEventListener('DOMContentLoaded', () => setTimeout(tick, 1000));
+    </script>
+  </head>
+  <body>
+    <main class="container" role="main">
+      <div class="icon" aria-hidden="true">
+        <!-- Success check icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 12l2 2 4-4" />
+          <circle cx="12" cy="12" r="9" />
+        </svg>
+      </div>
+      <h1>¡Tu mensaje fue enviado con éxito!</h1>
+      <p>Gracias por contactarnos. En breve nos comunicaremos contigo.</p>
+      <p>Serás redirigido a la página principal en <span id="countdown" class="countdown">6</span> segundos.</p>
+      <div class="actions">
+        <a class="btn" href="/" aria-label="Volver al inicio ahora">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 18l-6-6 6-6" />
+          </svg>
+          Volver ahora
+        </a>
+        <a class="link" href="mailto:contacto@televigilanciagps.net">contacto@televigilanciagps.net</a>
+      </div>
+    </main>
+  </body>
+</html>
