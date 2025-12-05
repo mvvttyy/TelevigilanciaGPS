@@ -1,6 +1,8 @@
 import { TrendingDown, Users, Zap, Lock } from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
 import { SlideInLeft, SlideInRight } from "./AnimatedSection";
+import { useState } from "react";
+import freightVideo from "../assets/freight1.mov";
 import benefitsImg from "../assets/benefits.jpg";
 
 const benefits = [
@@ -35,16 +37,33 @@ const benefits = [
 ];
 
 export function Benefits() {
+  const [videoError, setVideoError] = useState(false);
+
   return (
     <section id="beneficios" className="relative">
       <div className="grid lg:grid-cols-2">
-        {/* Image Section */}
+        {/* Video/Image Section */}
         <SlideInLeft className="relative h-[600px] lg:h-auto">
-          <ImageWithFallback
-            src={benefitsImg}
-            alt="Centro de control logístico"
-            className="w-full h-full object-cover"
-          />
+          {!videoError ? (
+            <video
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+              poster={benefitsImg}
+              onError={() => setVideoError(true)}
+              className="w-full h-full object-cover"
+            >
+              <source src={freightVideo} type="video/quicktime" />
+            </video>
+          ) : (
+            <ImageWithFallback
+              src={benefitsImg}
+              alt="Centro de control logístico"
+              className="w-full h-full object-cover"
+            />
+          )}
           <div className="absolute inset-0 bg-gradient-to-r from-transparent to-black/20"></div>
         </SlideInLeft>
 

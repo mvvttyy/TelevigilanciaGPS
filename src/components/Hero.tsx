@@ -1,16 +1,63 @@
 import { MapPin, ArrowRight, Play } from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
 import { motion } from "framer-motion";
+import truckVideo from "../assets/truck.mov";
+import truckVideo2 from "../assets/truck2.mov";
+import { useRef, useState } from "react";
 
 export function Hero() {
+  // Intercalar dos videos con transición suave
+  const videoARef = useRef<HTMLVideoElement>(null);
+  const videoBRef = useRef<HTMLVideoElement>(null);
+  const [active, setActive] = useState<0 | 1>(0); // 0: truck.mov, 1: truck2.mov
+  const [isTransitioning, setIsTransitioning] = useState(false);
+  const [incoming, setIncoming] = useState<0 | 1>(1);
+
+  const handleTimeUpdate = () => {
+    const currentVideo = active === 0 ? videoARef.current : videoBRef.current;
+    if (!currentVideo || isTransitioning) return;
+    const { duration, currentTime } = currentVideo;
+    if (!duration || !isFinite(duration)) return;
+    // Iniciar crossfade ~0.6s antes del final
+    if (duration - currentTime <= 0.6) {
+      const nextIdx: 0 | 1 = active === 0 ? 1 : 0;
+      const nextVideo = nextIdx === 0 ? videoARef.current : videoBRef.current;
+      if (!nextVideo) return;
+      setIncoming(nextIdx);
+      setIsTransitioning(true);
+      nextVideo.currentTime = 0;
+      nextVideo.play();
+      // Completar transición y alternar activo
+      setTimeout(() => {
+        currentVideo.pause();
+        setActive(nextIdx);
+        setIsTransitioning(false);
+      }, 700);
+    }
+  };
+
   return (
     <section id="inicio" className="relative h-screen min-h-[600px] flex items-center">
-      {/* Background Image */}
+      {/* Background Videos */}
       <div className="absolute inset-0 z-0">
-        <ImageWithFallback
-          src="https://images.unsplash.com/photo-1710331872194-4e601b9a11b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0cnVjayUyMGZsZWV0JTIwaGlnaHdheXxlbnwxfHx8fDE3NjQ2Mjk3NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-          alt="Flota de camiones"
-          className="w-full h-full object-cover"
+        <video
+          ref={videoARef}
+          src={truckVideo}
+          autoPlay
+          muted
+          playsInline
+          preload="auto"
+          onTimeUpdate={handleTimeUpdate}
+          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ${active === 0 ? "opacity-100" : "opacity-0"} ${isTransitioning && active === 0 ? "opacity-0" : ""}`}
+        />
+        <video
+          ref={videoBRef}
+          src={truckVideo2}
+          muted
+          playsInline
+          preload="auto"
+          onTimeUpdate={handleTimeUpdate}
+          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ${active === 1 ? "opacity-100" : "opacity-0"} ${isTransitioning && incoming === 1 ? "opacity-100" : ""}`}
         />
         <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/40"></div>
       </div>
