@@ -6,6 +6,17 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <title>Televigilancia GPS — Monitoreo y gestión de flotas</title>
       
+      <!-- Performance hints: preconnect to CDNs and preload critical assets -->
+      <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+      <link rel="preconnect" href="https://storage.googleapis.com" crossorigin />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <!-- Preload hero videos for faster visual readiness -->
+      <link rel="preload" as="video" href="https://storage.googleapis.com/televigilancia-bucket/truck.mp4" />
+      <link rel="preload" as="video" href="https://storage.googleapis.com/televigilancia-bucket/truck2.mp4" />
+      <!-- Preload key images used above the fold -->
+      <link rel="preload" as="image" href="/src/assets/benefits.jpg" />
+
       <!-- SEO básicos -->
       <meta name="description" content="Plataforma de televigilancia y rastreo GPS para flotas. Seguimiento en tiempo real, análisis y comunicación. Operamos en Chile y Bolivia. ¡Cotiza hoy!" />
       <meta name="keywords" content="televigilancia,GPS,gestión de flotas,seguimiento,rastreo,monitoreo,Chile,Bolivia" />
@@ -39,7 +50,7 @@
       <!-- Google tag (gtag.js) -->
       <script>
         window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
+        function gtag(){dataLayer.push(arguments);}      
       </script>
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
       <script>
