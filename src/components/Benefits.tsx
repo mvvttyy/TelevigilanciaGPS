@@ -2,7 +2,7 @@ import { TrendingDown, Users, Zap, Lock } from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
 import { SlideInLeft, SlideInRight } from "./AnimatedSection";
 import { useState } from "react";
-const freightVideo = "https://storage.googleapis.com/televigilancia-bucket/freight1.mov";
+const freightVideo = "https://storage.googleapis.com/televigilancia-bucket/freight.mp4";
 import benefitsImg from "../assets/benefits.jpg";
 
 const benefits = [
@@ -55,7 +55,7 @@ export function Benefits() {
               onError={() => setVideoError(true)}
               className="w-full h-full object-cover"
             >
-              <source src={freightVideo} type="video/quicktime" />
+              <source src={freightVideo} type="video/mp4" />
             </video>
           ) : (
             <ImageWithFallback
