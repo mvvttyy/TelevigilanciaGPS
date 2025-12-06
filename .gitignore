@@ -1,0 +1,2 @@
+# Ignore large local video files (served from bucket URLs)
+src/assets/*.mov
