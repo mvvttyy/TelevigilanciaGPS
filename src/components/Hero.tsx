@@ -1,8 +1,8 @@
 import { MapPin, ArrowRight, Play } from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
 import { motion } from "framer-motion";
-import truckVideo from "../assets/truck.mov";
-import truckVideo2 from "../assets/truck2.mov";
+const truckVideo = "https://storage.googleapis.com/televigilancia-bucket/truck.mov";
+const truckVideo2 = "https://storage.googleapis.com/televigilancia-bucket/truck2.mov";
 import { useRef, useState } from "react";
 
 export function Hero() {
