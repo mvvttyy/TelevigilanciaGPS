@@ -57,20 +57,20 @@ export function ClientLogos() {
         </div>
 
         <AnimatedSection delay={0.6} className="mt-16 text-center">
-          <div className="inline-flex items-center gap-12 text-gray-600">
+          <div className="flex flex-wrap items-center justify-center gap-6 md:gap-12 text-gray-600">
             <div>
-              <div className="text-4xl text-blue-600 mb-2">500+</div>
+              <div className="text-3xl md:text-4xl text-blue-600 mb-2">500+</div>
               <p>Clientes Activos</p>
             </div>
-            <div className="w-px h-16 bg-gray-300"></div>
+            <div className="hidden md:block w-px h-16 bg-gray-300"></div>
             <div>
-              <div className="text-4xl text-blue-600 mb-2">10,000+</div>
+              <div className="text-3xl md:text-4xl text-blue-600 mb-2">10,000+</div>
               <p>Vehículos Monitoreados</p>
             </div>
-            <div className="w-px h-16 bg-gray-300"></div>
+            <div className="hidden md:block w-px h-16 bg-gray-300"></div>
             <div>
-              <div className="text-4xl text-blue-600 mb-2">15+</div>
-              <p>Años de Experiencia</p>
+              <div className="text-3xl md:text-4xl text-blue-600 mb-2">15+</div>
+              <p className="break-words">Años de Experiencia</p>
             </div>
           </div>
         </AnimatedSection>
