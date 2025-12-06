@@ -9,7 +9,7 @@ import { Navigation } from "./components/Navigation";
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-white scroll-smooth">
+    <div className="min-h-screen bg-white scroll-smooth overflow-x-hidden">
       <Navigation />
       <Hero />
       <Features />
