@@ -11,6 +11,21 @@ import { useEffect, useState } from "react";
 export default function App() {
   const [isLoaded, setIsLoaded] = useState(false);
 
+  // Redirect specific paths to the main route
+  useEffect(() => {
+    const redirectPaths = new Set([
+      "/flotas",
+      "/autos",
+      "/beneficios",
+      "/servicios",
+      "/soporte",
+      "/contacto",
+    ]);
+    if (redirectPaths.has(window.location.pathname)) {
+      window.history.replaceState(null, "", "/");
+    }
+  }, []);
+
   useEffect(() => {
     const handleLoad = () => setIsLoaded(true);
     window.addEventListener("load", handleLoad);
