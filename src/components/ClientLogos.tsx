@@ -36,7 +36,7 @@ export function ClientLogos() {
         <AnimatedSection className="text-center mb-16">
           <h2 className="text-gray-900 mb-4">Empresas que Confían en Nosotros</h2>
           <p className="text-gray-600 max-w-2xl mx-auto text-xl">
-            Más de 500 empresas líderes en logística y transporte confían en Televigilancia GPS
+            Empresas líderes en logística y transporte confían en Televigilancia GPS
           </p>
         </AnimatedSection>
 
