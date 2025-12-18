@@ -2,5 +2,13 @@
   "buildCommand": "npm run build",
   "outputDirectory": "build",
   "framework": "vite",
-  "installCommand": "npm install"
+  "installCommand": "npm install",
+  "rewrites": [
+    { "source": "/flotas", "destination": "/index.html" },
+    { "source": "/autos", "destination": "/index.html" },
+    { "source": "/beneficios", "destination": "/index.html" },
+    { "source": "/servicios", "destination": "/index.html" },
+    { "source": "/soporte", "destination": "/index.html" },
+    { "source": "/contacto", "destination": "/index.html" }
+  ]
 }
