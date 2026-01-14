@@ -2,15 +2,15 @@ import { ArrowRight, Phone, Mail, MapPin as MapPinIcon } from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
 import { SlideInLeft, SlideInRight } from "./AnimatedSection";
 
-import type { FormEvent } from "react";
-
 export function CTA() {
   // Genera un transaction_id simple y establece dinámicamente los parámetros para la página de éxito
-  const handleSubmitPrepareNext = (e: FormEvent<HTMLFormElement>) => {
+  const handleSubmitPrepareNext = (e: React.FormEvent<HTMLFormElement>) => {
     const form = e.currentTarget;
     const nextInput = form.querySelector('input[name="_next"]') as HTMLInputElement | null;
     const origin = typeof window !== 'undefined' ? window.location.origin : 'https://televigilanciagps.vercel.app';
+    // transaction_id dinámico (lead + timestamp + número aleatorio)
     const transactionId = `lead-${Date.now()}-${Math.floor(Math.random() * 1_000_000)}`;
+    // Si en el futuro tienes un valor real, reemplaza estos datos
     const value = 1;
     const currency = 'CLP';
     if (nextInput) {
@@ -120,7 +120,7 @@ export function CTA() {
               {/* FormSubmit config */}
               <input type="hidden" name="_subject" value="Nueva solicitud de cotización - Televigilancia GPS" />
               <input type="hidden" name="_template" value="table" />
-              <input type="hidden" name="_cc" value="contacto@televigilancia.net" />
+              <input type="hidden" name="_cc" value="matiasarcos@hotmail.com" />
               <input type="hidden" name="_next" value={`${typeof window !== 'undefined' ? window.location.origin : 'https://televigilanciagps.vercel.app'}/success.html`} />
               <input type="hidden" name="_url" value={`${typeof window !== 'undefined' ? window.location.href : 'https://televigilanciagps.vercel.app/'}`} />
               {/* Si no deseas reCAPTCHA automático de FormSubmit, descomenta la línea siguiente */}
