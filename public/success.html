@@ -3,33 +3,6 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17661210040"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);} 
-      gtag('js', new Date());
-      gtag('config', 'AW-17661210040');
-    </script>
-
-    <!-- Event snippet for Compra conversion page -->
-    <script>
-      (function(){
-        const params = new URLSearchParams(window.location.search);
-        const transaction_id = params.get('transaction_id') || '';
-        const valueParam = params.get('value');
-        const currencyParam = params.get('currency');
-        const value = valueParam ? parseFloat(valueParam) : 1.0;
-        const currency = currencyParam || 'CLP';
-        gtag('event', 'conversion', {
-          'send_to': 'AW-17661210040/2looCK6LscsbELjbwuVB',
-          'value': value,
-          'currency': currency,
-          'transaction_id': transaction_id
-        });
-      })();
-    </script>
     <title>Envío Exitoso | Televigilancia GPS</title>
     <meta name="description" content="Tu mensaje fue enviado correctamente.">
     <style>
