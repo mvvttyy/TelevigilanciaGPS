@@ -2,7 +2,7 @@ import { TrendingDown, Users, Zap, Lock } from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
 import { SlideInLeft, SlideInRight } from "./AnimatedSection";
 import { useState } from "react";
-const freightVideo = "https://storage.googleapis.com/televigilancia-bucket/freight.mp4";
+const freightVideo = "https://r2.fivemanage.com/lEWWnbQvDRYauDzkD8dSw/freight.mp4";
 import benefitsImg from "../assets/benefits.jpg";
 
 const benefits = [
